@@ -128,9 +128,9 @@ const SigninPage = async ({params}: Props) => {
                           <input
                             type="checkbox"
                             id="checkboxLabel"
-                            className="sr-only"
+                            className="peer sr-only"
                           />
-                          <div className="box border-body-color/20 mr-4 flex h-5 w-5 items-center justify-center rounded-sm border dark:border-white/10">
+                          <div className="peer-checked:[&>span]:opacity-100 border-body-color/20 mr-4 flex h-5 w-5 items-center justify-center rounded-sm border dark:border-white/10">
                             <span className="opacity-0">
                               <svg
                                 width="11"
